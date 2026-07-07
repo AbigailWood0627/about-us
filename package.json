@@ -10,9 +10,11 @@
   },
   "dependencies": {
     "expo": "~54.0.34",
+    "expo-image": "~3.0.11",
     "expo-status-bar": "~3.0.9",
     "react": "19.1.0",
-    "react-native": "0.81.5"
+    "react-native": "0.81.5",
+    "react-native-images-collage": "^3.3.5"
   },
   "private": true
 }
